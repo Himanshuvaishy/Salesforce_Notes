@@ -1,0 +1,1 @@
+System.debug(Calculate.add(10, 5));
